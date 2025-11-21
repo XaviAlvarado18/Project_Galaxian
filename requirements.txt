@@ -1,0 +1,18 @@
+# Core RL / Atari
+gymnasium[atari,accept-rom-license]==0.29.1
+ale-py==0.8.1
+shimmy>=0.2.1,<1.0
+
+# Video
+imageio==2.34.1
+imageio-ffmpeg==0.4.9
+
+# NumPy estable para Gymnasium 0.29 (evitar NumPy 2.x)
+numpy==1.26.4
+
+# Utilidades
+cloudpickle==2.2.1
+typing_extensions>=4.5.0
+
+# Zona horaria Windows
+tzdata==2023.3
